@@ -1,0 +1,10 @@
+# 视频成片不进仓库：文件大，GitHub 不适合放大视频
+# 成片请发抖音 / B站，仓库里只留菜谱、提示词和脚本
+*.mp4
+*.mov
+*.json
+.thumbnails/
+concat.txt
+hands-60s.mp4
+clip*.mp4
+media-generation-*.mp4
