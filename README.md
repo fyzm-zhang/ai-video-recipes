@@ -7,6 +7,7 @@
 ## 菜谱
 
 - [01 非遗的手 — 景德镇拉坯](recipes/01-hands-intangible/README.md) — 只拍手，不拍脸，60 秒，16:9，1280x720
+- [02 24节气一扇窗 — 同一扇窗看六个节气](recipes/02-window-24-terms/README.md) — 机位锁死，只换窗外，60 秒，16:9，1280x720
 
 ## License
 
