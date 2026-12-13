@@ -8,6 +8,7 @@
 
 - [01 非遗的手 — 景德镇拉坯](recipes/01-hands-intangible/README.md) — 只拍手，不拍脸，60 秒，16:9，1280x720
 - [02 24节气一扇窗 — 同一扇窗看六个节气](recipes/02-window-24-terms/README.md) — 同一条推镜路线（咖啡→台灯→窗外），只换窗外季节，60 秒，16:9，1280x720
+- [03 一扇窗看城市 — 从清晨到深夜](recipes/03-window-city-day/README.md) — 同一条推镜路线（咖啡→台灯→窗外），只换时段，60 秒，16:9，1280x720
 
 ## License
 
