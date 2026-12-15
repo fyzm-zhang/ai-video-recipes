@@ -225,7 +225,7 @@ ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1 ha
 这个菜谱的骨架不变，只换主体和动作，就能出新菜谱：
 
 - **打铁花：** 夜晚，同一双手，铁水泼向空中，火花四溅。注意：只拍手和火花，别拍脸，夜景更能藏 AI 痕迹。
-- **糖画：** 午后集市，同一双手，铜勺舀糖浆在石板上画龙。金色糖浆 + 冷调背景，反差最强。
+- **糖画：** 已做成[菜谱 05 非遗的手·糖画](../05-hands-sugar-painting/README.md)。
 - **剪纸：** 已做成[菜谱 04 非遗的手·剪纸](../04-hands-paper-cutting/README.md)。
 
 ## 检查清单：发之前打勾
