@@ -11,6 +11,7 @@
 - [03 一扇窗看城市 — 从清晨到深夜](recipes/03-window-city-day/README.md) — 同一条推镜路线（咖啡→台灯→窗外），只换时段，60 秒，16:9，1280x720
 - [04 非遗的手·剪纸 — 一张红纸展开成窗花](recipes/04-hands-paper-cutting/README.md) — 只拍手，对折决定对称，展开才见全貌，60 秒，16:9，1280x720
 - [05 非遗的手·糖画 — 一勺糖，一笔龙](recipes/05-hands-sugar-painting/README.md) — 只拍手，糖浆靠重力落线，铲起举光，60 秒，16:9，1280x720
+- [06 非遗的手·刺绣 — 一针一针绣出梅花](recipes/06-hands-embroidery/README.md) — 只拍手，针必须穿布走线，举绷对光收尾，60 秒，16:9，1280x720
 
 ## License
 
