@@ -14,6 +14,7 @@
 - [06 非遗的手·刺绣 — 一针一针绣出梅花](recipes/06-hands-embroidery/README.md) — 只拍手，针必须穿布走线，举绷对光收尾，60 秒，16:9，1280x720
 - [07 非遗的手·扎染 — 捆住的地方，留白](recipes/07-hands-tie-dye/README.md) — 只拍手，出缸见空气才由绿转蓝，展开四象限对称，60 秒，16:9，1280x720
 - [08 非遗的手·竹编 — 一上一下，纹才成立](recipes/08-hands-bamboo-weaving/README.md) — 只拍手，纬篾挑一压一穿过经篾，举匾对光收尾，60 秒，16:9，1280x720
+- [09 非遗的手·榫卯 — 不用一颗钉](recipes/09-hands-mortise-tenon/README.md) — 只拍手，木头只减、缝隙只从有到无，合拢验牢收尾，60 秒，16:9，1280x720
 
 ## License
 
